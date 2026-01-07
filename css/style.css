@@ -265,14 +265,16 @@ margin-bottom: 14px;
   background: var(--btncolor);
   border-radius: 50%;
   padding: 31px 35px;
-  border: 12px solid rgba(149, 169, 134, 0.2);
+  box-shadow: 20% solid rgba(149, 169,134, 0.2);
+  margin-bottom: 32px;
+  /* display: flex;
+  justify-content: center;
+  align-items: center; */
+  
 }
 .round img{
-  /* margin: 0 auto; */
-  display: flex-inlinei;
-  flex-wrap: wrap;
-  align-items:center;
-  justify-content: center;
+  margin: 0 auto;
+
 }
 .title5{
 line-height: 42px;
